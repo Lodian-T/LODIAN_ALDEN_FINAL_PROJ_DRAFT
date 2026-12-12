@@ -71,14 +71,12 @@ Each pair must include a `README.md` file inside their folder. Use this format:
   <p> The operators and owners of the CNC machine could be hamrd, due to the uncertainty of the predictions, owners may encounter financial and production issues if the preventive maintenance of their machines are delayed or postponed.
   For the operators, their safety will be somewhat at risk, but mainly their systematic production line might be distorted and changed. </p>
   
-- ###What in the data could make the model unfair or biased.
-  The dataset contains mostly 'No Failure' results (96.25%) and very few 'Failure' outcomes (3.75%), which may lead to hindrances such as biased predictions. This resulted in the students providing an approach to avoid such issues to happen
-  which was to include a code 'class_weight='balanced'.
+- ### What in the data could make the model unfair or biased.
+  <p>The dataset contains mostly 'No Failure' results (96.25%) and very few 'Failure' outcomes (3.75%), which may lead to hindrances such as biased predictions. This resulted in the students providing an approach to avoid such issues to happen which was to include a code 'class_weight='balanced'.  </p>
   
-- What you would need before anyone could trust this in a real system.
-
-  The students considers increasing the data with machine failure or breakdowns, this is to avoid biased and imbalance predictions. Expand the dataset entirely with other factors that may affect
-  CNC machining operations. Adding the data that includes the type of material of the workpiece that can harm or wear the tools and other machine parts can also be helpful.  
+- ### What you would need before anyone could trust this in a real system.
+  <p>The students considers increasing the data with machine failure or breakdowns, this is to avoid biased and imbalance predictions. Expand the dataset entirely with other factors that may affect
+  CNC machining operations. Adding the data that includes the type of material of the workpiece that can harm or wear the tools and other machine parts can also be helpful. </p>
 
 ## 8. Key Insights
 - Using Logistic Regression model in this data reached 81.00% accuracy, catching 63 of 75 failures and raising 368 false alarms.
@@ -89,3 +87,5 @@ Each pair must include a `README.md` file inside their folder. Use this format:
 ## 9. How to Run
 - Open the notebook in Google Colab.
 - Install dependencies from `requirements.txt`.
+- Upload and load the preprocessed dataset.
+- Run the programs according to their respective sections (Section 1 - 13)
