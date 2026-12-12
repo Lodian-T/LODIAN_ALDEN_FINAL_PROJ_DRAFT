@@ -215,7 +215,7 @@ Each pair must include a `README.md` file inside their folder. Use this format:
 
 ## 4. Model
 - **Model used: Logistic Regression**
-- **Why this model fits our target column:** <p>The typical output of logistic regression machine-learning model is based on classification. Given that the output of our model classifies whether a machine would fail or maintain optimal performance based on multiple variables. The group has identified that it is possible to sort/classify the target output of the model, and has thus come to the conclusion to use a logistic-regression model.</p>
+- **Why this model fits our target column:** <p>The typical output of logistic regression machine-learning model is based on classification. Given that the output of our model classifies whether a machine would fail or maintain optimal performance based on multiple variables. The group has identified that it is possible to sort/classify the target output of the model, and has thus come to the conclusion to use a logistic regression model.</p>
 - **Feature scaling used:** yes or no, and why? <p>Yes, feature scaling was used on the model. The values of the features in the dataset have different numerical scales and ranges. So in order to make the values comparable to each other, scaling must be performed. </p>
 
 ## 5. Results
