@@ -199,7 +199,7 @@ Each pair must include a `README.md` file inside their folder. Use this format:
 ## 1. Group Information
 - **Group Name: Group 10**
 - **Members: Marasigan, Alden B., Tupas, Lodian B.**
-- **Topic: CNC Failure Predictive Maintenance Dataset **
+- **Topic: CNC Failure Predictive Maintenance Dataset**
 - **Video Link:**
 
 ## 2. Dataset
