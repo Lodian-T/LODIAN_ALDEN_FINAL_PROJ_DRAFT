@@ -223,10 +223,11 @@ Each pair must include a `README.md` file inside their folder. Use this format:
 - **What the numbers mean for our topic:** (2 or 3 sentences)
 - Embed your result images here:
   ```markdown
+
   <img width="576" height="458" alt="METRICS" src="https://github.com/user-attachments/assets/629b0d95-17b7-40ab-9fc5-e4bde71e255d" />
 
   ```
-
+<img width="576" height="458" alt="METRICS" src="https://github.com/user-attachments/assets/629b0d95-17b7-40ab-9fc5-e4bde71e255d" />
 ## 6. Testing on New Data
 - List each new data point, the input values, the prediction, and whether it makes sense.
 
