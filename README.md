@@ -209,14 +209,14 @@ Each pair must include a `README.md` file inside their folder. Use this format:
 - **Number of rows and columns after cleaning: 10,000 Rows and 7 Columns (6 Variable Columns and 1 Target Column)**
 
 ## 3. The Prediction Problem
-- **Target column: Machine Failure **
+- **Target column: Machine Failure**
 - **Input columns: Type (Light-duty, Medium-duty, Heavy-duty), Air Temperature, Process Temperature, Rotational Speed, Torque, and Tool Wear**
 - **Is this a number or a class? The expected output of this machine-learning model is a classification-type answer. The value 0 means no failure and the machine is operating optimally. A value of 1 means a failure is detected and the machine has failed**
 
 ## 4. Model
 - **Model used: Logistic Regression**
-- **Why this model fits our target column:** (2 or 3 sentences)
-- **Feature scaling used:** yes or no, and why
+- **Why this model fits our target column: The typical output of logistic regression machine-learning model is based on classification. Given that the output of our model classifies whether a machine would fail or maintain optimal performance based on multiple variables. The group has identified that it is possible to sort/classify the target output of the model, and has thus come to the conclusion to use a logistic-regression model.** (2 or 3 sentences)
+- **Feature scaling used: Yes, feature scaling was used on the model. The values of the features in the dataset have different numerical scales and ranges. So in order to make the values comparable to each other, scaling must be performed.** yes or no, and why
 
 ## 5. Results
 - **Metrics:** (R squared and adjusted R squared, or confusion matrix and accuracy)
