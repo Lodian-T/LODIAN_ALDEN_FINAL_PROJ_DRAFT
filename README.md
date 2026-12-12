@@ -25,14 +25,37 @@ Each pair must include a `README.md` file inside their folder. Use this format:
 - **Feature scaling used:** yes or no, and why? <p>Yes, feature scaling was used on the model. The values of the features in the dataset have different numerical scales and ranges. So in order to make the values comparable to each other, scaling must be performed. </p>
 
 ## 5. Results
-- **Metrics:** (R squared and adjusted R squared, or confusion matrix and accuracy)
+ **Metrics:**
+|  | Precision | Recall | f1-score | Support | 
+|---|---|---|---|---|
+| No Failure| 0.99 | 0.81 | 0.89 | 1925 | 
+| Failure | 0.15 | 0.84| 0.25 | 75 |
+| Accuracy | | | 0.81 | 2000 | 
+| Macro Average | 0.57 | 0.82 | 0.57 | 2000 | 
+| Weighted Average | 0.96 | 0.81 | 0.87 | 2000 | 
+
 - **What the numbers mean for our topic:** (2 or 3 sentences)
 - Embed your result images here:
   ```markdown
-  ![Confusion Matrix](<img width="576" height="458" alt="METRICS" src="https://github.com/user-attachments/assets/629b0d95-17b7-40ab-9fc5-e4bde71e255d" />)
+   ![Confusion Matrix](./images/confusion-matrix.png)
   ```
 ## 6. Testing on New Data
-- List each new data point, the input values, the prediction, and whether it makes sense.
+
+  In the video presentation, the students used a set of data points that were used for testing. The data points used are seen below.
+
+| Machine | Type | Air Temperature (K) | Process Temperature (K) | Rotational speed (rpm) | Torque (Nm) | Tool wear (min) | Expected Output |
+|---|---|---|---|---|---|---|---|
+| A | H | 300.3 | 310.2 | 1369 | 48.8 | 36 | 0 (No failure) |
+| B | L | 296.9| 308.1 | 1435 | 45.3 | 62 | 0 (No failure) |
+| C | L | 302.5 | 310.9 | 1356 | 55.5 | 101 | 1 (Failure) |
+
+### Explanation for each machine outcomes:
+
+| Machine | Explanation |
+|---|---|
+| Machine A (expected: no failure) = makes sense | Its temperature gap is 9.9 K, which is above the 8.6 K heat limit, and its power, torque and tool wear are all within safe limits. A "no failure" prediction therefore makes sense. Its high torque (48.8 Nm) and low speed could still push the model toward a false alarm, which would be a limitation. |
+| Machine B (expected: no failure) = makes sense | Every reading is normal, with an 11.2 K temperature gap, safe power and a lightly used tool (62 min). It is the clearest healthy machine, so a "no failure" prediction with a low probability makes sense. If the model flags it, that would be a false alarm. |
+| Machine C (expected: failure) = makes sense | Its temperature gap is only 8.4 K which is under 8.6 K and its speed is 1,356 rpm being under 1,380, so the heat dissipation rule makes it fail. A "failure" prediction therefore makes sense. The model can't see the temperature gap, so if it predicts failure it is probably reacting to the high torque and low speed instead, and if it predicts no failure it missed a real failure. |
 
 ## 7. Limitations and Responsible Use
 - What this model should **not** be used for.
