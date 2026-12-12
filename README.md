@@ -237,3 +237,7 @@ Each pair must include a `README.md` file inside their folder. Use this format:
 
 ## 8. Key Insights
 - 3 to 5 main findings.
+
+## 9. How to Run
+- Open the notebook in Google Colab.
+- Install dependencies from `requirements.txt`.
