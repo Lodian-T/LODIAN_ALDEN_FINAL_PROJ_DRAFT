@@ -25,6 +25,7 @@ Each pair must include a `README.md` file inside their folder. Use this format:
 - **Feature scaling used:** yes or no, and why? <p>Yes, feature scaling was used on the model. The values of the features in the dataset have different numerical scales and ranges. So in order to make the values comparable to each other, scaling must be performed. </p>
 
 ## 5. Results
+
  **Metrics:**
 |  | Precision | Recall | f1-score | Support | 
 |---|---|---|---|---|
@@ -34,7 +35,11 @@ Each pair must include a `README.md` file inside their folder. Use this format:
 | Macro Average | 0.57 | 0.82 | 0.57 | 2000 | 
 | Weighted Average | 0.96 | 0.81 | 0.87 | 2000 | 
 
-- **What the numbers mean for our topic:** (2 or 3 sentences)
+ **What the numbers mean for our topic:** 
+ 
+   These numbers represents the data and computed results of the model based on each respective sections. Focusing on the Confusion matrix results, the calculated precision of 'No Failure' was 0.99, which means that when the model
+   predicts that the machine is healthy it is most definitely true. As for its accuracy which has an accumulated 81 percent accuracy, it means that majority of the shared predictions are correct which is approximately 1620/2000 correct        predictions.
+   
 - Embed your result images here:
   ```markdown
    ![Confusion Matrix](./images/confusion-matrix.png)
@@ -58,13 +63,28 @@ Each pair must include a `README.md` file inside their folder. Use this format:
 | Machine C (expected: failure) = makes sense | Its temperature gap is only 8.4 K which is under 8.6 K and its speed is 1,356 rpm being under 1,380, so the heat dissipation rule makes it fail. A "failure" prediction therefore makes sense. The model can't see the temperature gap, so if it predicts failure it is probably reacting to the high torque and low speed instead, and if it predicts no failure it missed a real failure. |
 
 ## 7. Limitations and Responsible Use
-- What this model should **not** be used for.
-- Who could be harmed if the prediction is wrong, and how badly.
-- What in the data could make the model unfair or biased.
+
+- ### What this model should **not** be used for.
+  <p> The model should not be used as the only source of information in regards to CNC equipment failure and preventive maintenance. The model is merely a supplement and accompaniment to the engineer's experience in the specified field and       should not be treated as the engineer's replacement. Not only that, do not use this model as a benchmark for the CNC's maximum operating limits, nor should you push the machine to run within that range. Always operate the CNC under safe, controlled conditions that respect the limits of the material, workspace, and equipment. </p>
+  
+- ### Who could be harmed if the prediction is wrong, and how badly.
+  <p> The operators and owners of the CNC machine could be hamrd, due to the uncertainty of the predictions, owners may encounter financial and production issues if the preventive maintenance of their machines are delayed or postponed.
+  For the operators, their safety will be somewhat at risk, but mainly their systematic production line might be distorted and changed. </p>
+  
+- ###What in the data could make the model unfair or biased.
+  The dataset contains mostly 'No Failure' results (96.25%) and very few 'Failure' outcomes (3.75%), which may lead to hindrances such as biased predictions. This resulted in the students providing an approach to avoid such issues to happen
+  which was to include a code 'class_weight='balanced'.
+  
 - What you would need before anyone could trust this in a real system.
 
+  The students considers increasing the data with machine failure or breakdowns, this is to avoid biased and imbalance predictions. Expand the dataset entirely with other factors that may affect
+  CNC machining operations. Adding the data that includes the type of material of the workpiece that can harm or wear the tools and other machine parts can also be helpful.  
+
 ## 8. Key Insights
-- 3 to 5 main findings.
+- Using Logistic Regression model in this data reached 81.00% accuracy, catching 63 of 75 failures and raising 368 false alarms.
+- On the new data, 3 of 3 predictions matched what we expected.
+- The score is NOT good enough to be the only safeguard, it misses 16% of failures and only 15% of its alarms are real. It can serve as a first screening tool.
+- Logistic Regression draws a straight-line boundary, while failures often come from combinations such as torque x tool wear, so a tree-based model may do better.
 
 ## 9. How to Run
 - Open the notebook in Google Colab.
