@@ -197,24 +197,24 @@ A notebook that does not run gets no marks for building, evaluation or testing. 
 Each pair must include a `README.md` file inside their folder. Use this format:
 
 ## 1. Group Information
-- **Group Name:**
-- **Members:**
-- **Topic:**
+- **Group Name: Group 10**
+- **Members: Marasigan, Alden B., Tupas, Lodian B.**
+- **Topic: CNC Failure Predictive Maintenance Dataset **
 - **Video Link:**
 
 ## 2. Dataset
-- **Dataset Title:**
-- **Source (URL or reference):**
+- **Dataset Title: AI4I 2020 Predictive Maintenance Dataset**
+- **Source (URL or reference): https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset **
 - **Where the cleaned file came from:** (your midterm folder)
-- **Number of rows and columns after cleaning:**
+- **Number of rows and columns after cleaning: 10,000 Rows and 7 Columns (6 Variable Columns and 1 Target Column)**
 
 ## 3. The Prediction Problem
-- **Target column:**
-- **Input columns:**
-- **Is this a number or a class?**
+- **Target column: Machine Failure **
+- **Input columns: Type (Light-duty, Medium-duty, Heavy-duty), Air Temperature, Process Temperature, Rotational Speed, Torque, and Tool Wear**
+- **Is this a number or a class? The expected output of this machine-learning model is a classification-type answer. The value 0 means no failure and the machine is operating optimally. A value of 1 means a failure is detected and the machine has failed**
 
 ## 4. Model
-- **Model used:**
+- **Model used: Logistic Regression**
 - **Why this model fits our target column:** (2 or 3 sentences)
 - **Feature scaling used:** yes or no, and why
 
