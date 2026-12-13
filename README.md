@@ -40,10 +40,12 @@ Each pair must include a `README.md` file inside their folder. Use this format:
    These numbers represents the data and computed results of the model based on each respective sections. Focusing on the Confusion matrix results, the calculated precision of 'No Failure' was 0.99, which means that when the model
    predicts that the machine is healthy it is most definitely true. As for its accuracy which has an accumulated 81 percent accuracy, it means that majority of the shared predictions are correct which is approximately 1620/2000 correct        predictions.
    
-- Embed your result images here:
-  ```
-   ![Confusion Matrix]<img width="576" height="458" alt="METRICS" src="https://github.com/user-attachments/assets/70231335-7fe1-4f8c-9c5b-1c6a83623ed4" />
-  ```
+### Resulting Image
+  <p></p>
+  <p align="center"><img src="images/METRICS.png" alt="Confusion Matrix" width="500"></p>
+  <p align="center"> Confusion Matrix </p>
+  <p></p>
+  
 ## 6. Testing on New Data
 
   In the video presentation, the students used a set of data points that were used for testing. The data points used are seen below.
