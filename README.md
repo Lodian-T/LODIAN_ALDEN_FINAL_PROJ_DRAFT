@@ -6,12 +6,12 @@ Each pair must include a `README.md` file inside their folder. Use this format:
 - **Group Name: Group 10**
 - **Members: Marasigan, Alden B., Tupas, Lodian B.**
 - **Topic: CNC Failure Predictive Maintenance Dataset**
-- **Video Link:**
+- **Video Link:** [Video Presentation](https://drive.google.com/file/d/1c8z4IDrHmgOwTTFMlUv5G7z4aRCGksVE/view?usp=sharing)
 
 ## 2. Dataset
 - **Dataset Title:** <p>AI4I 2020 Predictive Maintenance Dataset</p>
-- **Source (URL or reference):** <p>https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset</p>
-- **Where the cleaned file came from:** (your midterm folder)
+- **Source (URL or reference):** [Dataset Source](https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset)
+- **Where the cleaned file came from:** [Midterm Notebook](https://drive.google.com/file/d/1apnOlXEI-z0M8mT7fBU9EFf-DXkKJA-Z/view?usp=sharing)
 - **Number of rows and columns after cleaning:** <p>10,000 Rows and 7 Columns (6 Variable Columns and 1 Target Column)</p>
 
 ## 3. The Prediction Problem
@@ -97,4 +97,4 @@ Each pair must include a `README.md` file inside their folder. Use this format:
 <p> This project was very interesting since it actually had us students create our own machine learning model. On the subject of the model itself, it could perform even better with an alternative machine learning model like a decision tree or something similar, and a larger dataset with more failure cases. However, the current model is sufficient for our purposes. In the future, I'd like to actually learn more about this subject and hopefully utilize it in my own endeavors. </p>
 
 -**Tupas:** 
-<p> Text Here </p>
+<p> Learning how to integrate everything from the start of the semester until this particular project was indeed fulfilling for me. I enjoyed applying what I learned and performed in preprocessing the dataset and using it in creating a machine learning model. As for the model at hand, Logistic regression was used, I was not very familiar with it along with our new dataset, but the project came out great and very interesting. The students were planning on justifying the findings of this project using the decision tree diagram, however, it was out of the students' bounds and understanding. </p>
