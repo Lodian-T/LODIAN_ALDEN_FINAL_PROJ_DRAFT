@@ -41,8 +41,8 @@ Each pair must include a `README.md` file inside their folder. Use this format:
    predicts that the machine is healthy it is most definitely true. As for its accuracy which has an accumulated 81 percent accuracy, it means that majority of the shared predictions are correct which is approximately 1620/2000 correct        predictions.
    
 - Embed your result images here:
-  ```markdown
-   ![Confusion Matrix](./images/confusion-matrix.png)
+  ```
+   ![Confusion Matrix]<img width="576" height="458" alt="METRICS" src="https://github.com/user-attachments/assets/70231335-7fe1-4f8c-9c5b-1c6a83623ed4" />
   ```
 ## 6. Testing on New Data
 
