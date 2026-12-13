@@ -68,7 +68,7 @@ Each pair must include a `README.md` file inside their folder. Use this format:
   <p> The model should not be used as the only source of information in regards to CNC equipment failure and preventive maintenance. The model is merely a supplement and accompaniment to the engineer's experience in the specified field and       should not be treated as the engineer's replacement. Not only that, do not use this model as a benchmark for the CNC's maximum operating limits, nor should you push the machine to run within that range. Always operate the CNC under safe, controlled conditions that respect the limits of the material, workspace, and equipment. </p>
   
 - ### Who could be harmed if the prediction is wrong, and how badly.
-  <p> The operators and owners of the CNC machine could be hamrd, due to the uncertainty of the predictions, owners may encounter financial and production issues if the preventive maintenance of their machines are delayed or postponed.
+  <p> The operators and owners of the CNC machine could be harmed, due to the uncertainty of the predictions, owners may encounter financial and production issues if the preventive maintenance of their machines are delayed or postponed.
   For the operators, their safety will be somewhat at risk, but mainly their systematic production line might be distorted and changed. </p>
   
 - ### What in the data could make the model unfair or biased.
@@ -89,3 +89,10 @@ Each pair must include a `README.md` file inside their folder. Use this format:
 - Install dependencies from `requirements.txt`.
 - Upload and load the preprocessed dataset.
 - Run the programs according to their respective sections (Section 1 - 13)
+
+## Reflection:
+-**Marasigan:**
+<p> This project was very interesting since it actually had us students create our own machine learning model. On the subject of the model itself, it could perform even better with an alternative machine learning model like a decision tree or something similar, and a larger dataset with more failure cases. However, the current model is sufficient for our purposes. In the future, I'd like to actually learn more about this subject and hopefully utilize it in my own endeavors. </p>
+
+-**Tupas:** 
+<p> Text Here </p>
