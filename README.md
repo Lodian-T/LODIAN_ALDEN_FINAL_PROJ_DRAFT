@@ -10,7 +10,7 @@ Each pair must include a `README.md` file inside their folder. Use this format:
 
 ## 2. Dataset
 - **Dataset Title: AI4I 2020 Predictive Maintenance Dataset**
-- **Source (URL or reference): https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset **
+- **Source (URL or reference): https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset**
 - **Where the cleaned file came from:** (your midterm folder)
 - **Number of rows and columns after cleaning: <p>10,000 Rows and 7 Columns (6 Variable Columns and 1 Target Column)</p>**
 
